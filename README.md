@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://nevera-rp.com/tebex/assets/nevera-court-github-banner.png" alt="Nevera Court — FiveM DOJ / Court System" width="100%">
+<img src="https://i.ibb.co/7drn9tz9/09e807bd0c5ee8e5f300f7f807748b68656b0f8e-2-1035x345.jpg" alt="Nevera Court — FiveM DOJ / Court System" width="100%">
 
 # Nevera Court Lite
 
